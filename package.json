@@ -1,0 +1,21 @@
+{
+  "name": "bgl-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server wrapping bgl CLI for Backlog integration",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "bgl-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
