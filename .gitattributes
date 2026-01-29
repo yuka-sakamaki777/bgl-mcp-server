@@ -1,0 +1,6 @@
+# GitHub Linguist設定
+# distフォルダはビルド出力なので言語統計から除外
+dist/** linguist-generated=true
+
+# TypeScriptとして認識させる
+*.ts linguist-language=TypeScript
